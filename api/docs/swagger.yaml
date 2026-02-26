@@ -1,0 +1,26 @@
+basePath: /
+host: localhost:8080
+info:
+  description: API MVP интернет-магазина GoShop.
+  title: GoShop API
+  version: "1.0"
+paths:
+  /api/health:
+    get:
+      description: Возвращает статус сервиса
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Health check
+      tags:
+      - system
+schemes:
+- http
+- https
+swagger: "2.0"

@@ -1,0 +1,42 @@
+# Локальные секреты
+.env
+.env.local
+.env.*.local
+
+# Go
+/bin/
+/vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# Сборка
+/dist/
+/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+/tmp/
+/temp/
+
+# Покрытие тестов
+coverage.out
+coverage.html
+*.coverprofile

@@ -1,0 +1,30 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "description": "API MVP интернет-магазина GoShop.",
+        "title": "GoShop API",
+        "version": "1.0"
+    },
+    "host": "localhost:8080",
+    "basePath": "/",
+    "schemes": ["http", "https"],
+    "paths": {
+        "/api/health": {
+            "get": {
+                "description": "Возвращает статус сервиса",
+                "produces": ["application/json"],
+                "tags": ["system"],
+                "summary": "Health check",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "type": "object",
+                            "additionalProperties": { "type": "string" }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
